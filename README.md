@@ -50,3 +50,5 @@ ai_media_studio/
 ## Notes
 
 This starter does not remove watermarks, provenance labels, or authenticity metadata. Use media you own or have permission to edit. For production deployment, add authentication, CSRF protection, rate limiting, secure object storage, background processing, and automatic file-retention cleanup. Do not run Flask's development server with debug mode enabled in production.
+
+Project have completed
